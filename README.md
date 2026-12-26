@@ -13,6 +13,17 @@
 
 ---
 
+## Le projet en bref
+
+| Rôle | Parcours |
+| :--- | :--- |
+| Professeur | Créer et publier des cours, gérer les leçons et les sessions Live |
+| Étudiant | Consulter les cours publiés, regarder les vidéos et rejoindre les sessions Live |
+
+**Accès rapide :** [Fonctionnalités](#-fonctionnalités-principales) · [Architecture](#-architecture-technique) · [Installation](#-installation-locale) · [Tests](#-tests-et-vérifications) · [Sécurité](#-sécurité)
+
+---
+
 ## 🌐 Démonstration
 
 Le projet peut être exécuté en local en suivant les instructions d'installation ci-dessous. Aucune URL de démonstration publique n'est renseignée dans le dépôt.
