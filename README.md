@@ -13,20 +13,11 @@
 
 ---
 
-## 🌐 Application en ligne
+## 🌐 Démonstration
 
-**URL de l'application :** [À COMPLÉTER — URL Vercel]
+Le projet peut être exécuté en local en suivant les instructions d'installation ci-dessous. Aucune URL de démonstration publique n'est renseignée dans le dépôt.
 
-### Comptes de démonstration
-
-Deux comptes sont disponibles pour tester les fonctionnalités selon les rôles.
-
-| Rôle | Email | Mot de passe |
-|---|---|---|
-| 👨‍🏫 Professeur | `professor2.test@example.com` | À configurer |
-| 👨‍🎓 Étudiant | `ikramebaskane1@gmail.com` | À configurer |
-
-> **Note :** Ces comptes sont destinés à la démonstration du projet. Les accès doivent être configurés avec des identifiants dédiés à cet usage.
+Pour tester les deux parcours, configurez des comptes de démonstration dédiés (professeur et étudiant) dans votre environnement local. Ne publiez pas d'identifiants personnels ni de mots de passe dans le dépôt.
 
 ---
 
@@ -286,7 +277,7 @@ Plusieurs mécanismes ont été mis en place pour protéger les données et cont
 
 ## 📚 Documentation complémentaire
 
-Les documents techniques suivants accompagnent le projet :
+Les documents techniques suivants sont prévus en complément (non présents dans le dépôt actuel) :
 
 - `docs/note_decision_technique.pdf` : présentation de l'architecture et justification des choix techniques.
 - `docs/etude_technico_economique.pdf` : analyse des solutions VOD / Live, des coûts et des perspectives de montée en charge.
