@@ -9,7 +9,7 @@
 ![Prisma](https://img.shields.io/badge/Prisma-6-2D3748?logo=prisma)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql)
 ![Vercel](https://img.shields.io/badge/Deployment-Vercel-black?logo=vercel)
-![Tests](https://img.shields.io/badge/Tests-104%20passed-brightgreen)
+![Tests](https://img.shields.io/badge/Tests-104%20cases-blue)
 
 ---
 
@@ -149,13 +149,7 @@ npm install
 
 ### 3. Configurer les variables d'environnement
 
-Créer un fichier `.env` à la racine du projet à partir du modèle :
-
-```bash
-cp .env.example .env
-```
-
-Configurer ensuite la connexion à PostgreSQL :
+Créer un fichier `.env` à la racine du projet et y configurer la connexion à PostgreSQL :
 
 ```env
 DATABASE_URL="postgresql://user:password@localhost:5432/cours_platform?schema=public"
@@ -170,11 +164,12 @@ npx prisma migrate deploy
 npx prisma generate
 ```
 
-### 5. Charger les données de démonstration (si configuré)
+### 5. Préparer les comptes de démonstration
 
-```bash
-npx prisma db seed
-```
+- **Étudiant :** créer un compte via la page `/register` après le lancement de l'application.
+- **Professeur :** le script `prisma/seed.ts` prévoit deux comptes de démonstration à configurer via les variables `SEED_PROFESSOR_*` et `SEED_PROFESSOR_2_*`. La commande de seed Prisma n'est pas configurée dans ce dépôt ; ne pas exécuter `npx prisma db seed` sans avoir configuré ce script.
+
+Utiliser uniquement des identifiants de test dans l'environnement local.
 
 ### 6. Lancer le serveur de développement
 
@@ -210,7 +205,7 @@ npx tsc --noEmit
 npm run build
 ```
 
-**Résultats de validation annoncés :**
+**Résultats annoncés lors de la réalisation du projet (à revérifier localement) :**
 - 104 tests unitaires réussis.
 - Vérification TypeScript sans erreur.
 - Build de production réussi.
